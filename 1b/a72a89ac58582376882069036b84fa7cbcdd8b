@@ -1,0 +1,38 @@
+Src/Common/ApiServiceImp/BybitSpotMarginService.cs
+  s_b9bdb90195a1b8::t_bb77ddb1379cc3 779-782
+  s_b9bdb90195a1b8::t_8af99835b4c48f 767-778,783-791
+Tests/bybit.api.test/Tests/SpotMarginServiceEndpointTests.cs
+  s_b9bdb90195a1b8::t_bb77ddb1379cc3 73-89
+Src/Common/bybit.net.api.csproj
+  s_b9bdb90195a1b8::t_bb77ddb1379cc3 33-34
+  s_b9bdb90195a1b8::t_472bee1b1a2757 28-29
+CHANGELOG.md
+  s_b9bdb90195a1b8::t_bb77ddb1379cc3 8-13
+  s_b9bdb90195a1b8::t_26c0354bff6d45 14
+Src/Common/ApiServiceImp/BybitInstitutionService.cs
+  s_e381ab1ff83298::t_f236e6ace998a1 1-30
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2-bit.2+419f699",
+  "base_commit_sha": "1ba72a89ac58582376882069036b84fa7cbcdd8b",
+  "prompts": {},
+  "sessions": {
+    "s_b9bdb90195a1b8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22b2d-bd77-7142-91d7-c9d400ea9683",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "doris-xiao-bybit <doris.xiao@bybit.com>"
+    },
+    "s_e381ab1ff83298": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22af2-4402-72e1-bdf3-689c8a1d9431",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "doris-xiao-bybit <doris.xiao@bybit.com>"
+    }
+  }
+}
