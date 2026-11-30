@@ -25,20 +25,13 @@ Dive into a plethora of functionalities:
     <PackageReadmeFile>README.md</PackageReadmeFile>
     <RepositoryUrl>https://github.com/wuhewuhe/bybit.net.api</RepositoryUrl>
     <RepositoryType>git</RepositoryType>
-    <VersionPrefix>1.4.2</VersionPrefix>
-    <AssemblyVersion>1.4.2</AssemblyVersion>
+    <VersionPrefix>1.4.3</VersionPrefix>
+    <AssemblyVersion>1.4.3</AssemblyVersion>
     <NeutralLanguage>en</NeutralLanguage>
     <PackageTags>Bybit Future Spot Trading Option Inverse Linear Api Crypto Rest Http Https Webscoket WSS OpenApi</PackageTags>
     <PackageReleaseNotes>
-      ## Release-Notes
-      ### HTTP Request
-      - Account Service new endpoint Batch Set Collateral Coin and Get Collateral Info
-      - Position Service new endpoint Move Position and Get Move Position History
-
-      ### Change log
-      - GetExecutionList moved from PositionService to TradeService and rename to GetTradeHistory
-      - Set TP/SL Mode was deprecated because now tpsl is based on order level
-      - Set Risk Limit was deprecated because it will adapt automaticaaly by your hold position
+      - Institution: query connection limits.
+      - Spot Margin: get or set automatic repayment after eligible spot trades.
     </PackageReleaseNotes>
     <PackageLicenseFile>LICENSE</PackageLicenseFile>
     <PackageRequireLicenseAcceptance>False</PackageRequireLicenseAcceptance>
