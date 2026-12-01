@@ -764,5 +764,30 @@ namespace bybit.net.api.ApiServiceImp
         var result = await this.SendSignedAsync<string>(CANCEL_FIXED_BORROW_ORDER, HttpMethod.Post, query: query);
         return result;
     }
+
+    private const string GET_TRADE_AUTO_REPAY = "/v5/spot-margin-trade/get-trade-auto-repay";
+    /// <summary>
+    /// Get Trade Auto Repay
+    /// </summary>
+    public async Task<string?> GetTradeAutoRepay()
+    {
+        var result = await this.SendSignedAsync<string>(GET_TRADE_AUTO_REPAY, HttpMethod.Get);
+        return result;
+    }
+    private const string SET_TRADE_AUTO_REPAY = "/v5/spot-margin-trade/set-trade-auto-repay";
+    /// <summary>
+    /// Enables or disables automatic repayment after eligible spot trades.
+    /// This setting is separate from scheduled automatic repayment.
+    /// </summary>
+    /// <param name="autoRepay">"1" to enable; "0" to disable.</param>
+    public async Task<string?> SetTradeAutoRepay(string autoRepay)
+    {
+        var query = new Dictionary<string, object>
+        {
+            { "autoRepay", autoRepay }
+        };
+        var result = await this.SendSignedAsync<string>(SET_TRADE_AUTO_REPAY, HttpMethod.Post, query: query);
+        return result;
+    }
     }
 }

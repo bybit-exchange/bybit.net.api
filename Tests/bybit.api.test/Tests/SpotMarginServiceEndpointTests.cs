@@ -70,5 +70,22 @@ namespace bybit.api.test.Tests
             Assert.Equal("/v5/spot-margin-trade/fixedborrow-order-cancel", handler.Path);
             Assert.Equal("{\"orderId\":\"order-id\"}", handler.Body);
         }
+
+        [Theory]
+        [InlineData("0")]
+        [InlineData("1")]
+        public async Task SetTradeAutoRepay_SendsSwitchAsJsonString(string autoRepay)
+        {
+            var handler = new SignedRequestRecordingHandler(SuccessResponse);
+            using var client = new HttpClient(handler);
+            var service = new BybitSpotMarginService(client, "key", "secret", "https://api.bybit.com");
+
+            await service.SetTradeAutoRepay(autoRepay);
+
+            Assert.Equal(HttpMethod.Post, handler.Method);
+            Assert.Equal("/v5/spot-margin-trade/set-trade-auto-repay", handler.Path);
+            using var body = System.Text.Json.JsonDocument.Parse(handler.Body!);
+            Assert.Equal(autoRepay, body.RootElement.GetProperty("autoRepay").GetString());
+        }
     }
 }
