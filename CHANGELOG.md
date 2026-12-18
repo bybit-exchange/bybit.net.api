@@ -1,3 +1,10 @@
+## 1.4.4 — 2026-12-17
+
+### Added
+- `BybitCardService.GetCardLimit(...)`
+- `BybitCardService.ListCard(...)`
+- `BybitP2PService.UploadChatFile(...)`
+
 # Changelog
 
 All notable changes to this project will be documented in this file.

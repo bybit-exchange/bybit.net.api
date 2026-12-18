@@ -576,5 +576,22 @@ namespace bybit.net.api.ApiServiceImp
         return await SendSignedMultipartAsync<string>(UPLOAD_P2P_CHAT_FILE, content);
     }
 
+
+    /// <summary>
+    /// Upload a local chat file using the media type inferred from its extension.
+    /// </summary>
+    /// <param name="upload_file">Path to the local file.</param>
+    public Task<string?> UploadChatFile(string upload_file)
+    {
+        var contentType = Path.GetExtension(upload_file).ToLowerInvariant() switch
+        {
+            ".jpg" or ".jpeg" => "image/jpeg",
+            ".png" => "image/png",
+            ".pdf" => "application/pdf",
+            ".mp4" => "video/mp4",
+            _ => "application/octet-stream"
+        };
+        return UploadChatFile(filePath: upload_file, contentType: contentType);
+    }
     }
 }
